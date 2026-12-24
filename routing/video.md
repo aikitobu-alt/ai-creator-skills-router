@@ -5,3 +5,8 @@
 | Character video | Character continuity | AI video prompting | Same face/hair/outfit every clip |
 | Explainer Short | Explainer templates | FFmpeg finishing | One style, readable captions, no dead air |
 | Teardown loop | Coded 3D | Motion design | Exact parts, clean loop |
+
+## Lip-sync dialogue
+- **3-frame audit (Day 3):** first spoken word, hardest consonant cluster, silence after the last word — extracted from the delivered file, checked against the locked transcript. One mismatch fails the gate.
+
+
