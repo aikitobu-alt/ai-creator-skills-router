@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-24
+- Day 3: lip-sync routing — the 3-frame audit. Check the first spoken word, the hardest consonant cluster, and the silence after the last word against the locked transcript; one mismatch = draft, not publish, and only that segment re-renders. Free listing also on Agensi. Routing stays licence-clean, sources credited in sources.md.
 ## 2026-12-23
 - Day 2: presenter routing — voice first, picture second. Record/score the voice take, cut visuals to it, map mouth cues, frame-check exact words + visible lip movement; fail = draft, not publish. Principles credited: Lianhahaha/Flick (MIT), lanshu presenter pipeline (MIT). Catalog now 165 skills, routing stays licence-clean.
 ## 2026-12-22
