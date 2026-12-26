@@ -1,4 +1,7 @@
 # Changelog
+## 2026-12-26 — Day 5: the first-frame hook gate
+- Hook routing: freeze frame 1 muted at phone size — conflict visible, one subject, five-word promise, motion by second two. Score each 0-2; publish 7-8, rewrite 5-6, re-cut below 5. New Agensi skill "First-Frame Hook Gate for Shorts" ($7.99, pending review); Thumbnail 120px gate now live on Agensi at $6.99. Licence-clean, sources credited in sources.md.
+
 ## 2026-12-25 — Day 4: the 120px thumbnail gate
 
 - Thumbnail routing: shrink the final cover to 120px wide before publishing. One subject, one promise, three words maximum must read in one glance, then pass a grayscale separation check. Fail = redesign (fewer words, bigger subject, stronger contrast), never just enlarge. Free listing also on Agensi; routing stays licence-clean, sources credited in sources.md.
