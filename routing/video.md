@@ -10,3 +10,5 @@
 - **3-frame audit (Day 3):** first spoken word, hardest consonant cluster, silence after the last word — extracted from the delivered file, checked against the locked transcript. One mismatch fails the gate.
 
 
+- **First-frame hook gate (Day 5):** frame 1 muted — conflict, one subject, five-word promise, motion by 2s; score /8, publish only at 7+.
+
