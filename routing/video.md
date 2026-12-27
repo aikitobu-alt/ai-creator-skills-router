@@ -12,3 +12,7 @@
 
 - **First-frame hook gate (Day 5):** frame 1 muted — conflict, one subject, five-word promise, motion by 2s; score /8, publish only at 7+.
 
+- **Loop-end gate (Day 6):** last 2s — bridge line, visual echo, cut on
+    motion, no dead air; score /8, publish only at 7+.
+
+
