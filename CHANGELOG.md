@@ -1,4 +1,11 @@
 # Changelog
+## 2026-12-27 — Day 6: the loop-end gate
+- Ending routing: score the last two seconds — bridge line, visual echo,
+  cut on motion, no dead air. Score each 0-2; publish 7-8, rewrite the
+  ending 5-6, re-cut below 5. New Agensi skill "Loop-End Gate for Shorts"
+  ($5.99, pending review); First-Frame Hook Gate now live on Agensi at
+  $7.99. Licence-clean, sources credited in sources.md.
+
 ## 2026-12-26 — Day 5: the first-frame hook gate
 - Hook routing: freeze frame 1 muted at phone size — conflict visible, one subject, five-word promise, motion by second two. Score each 0-2; publish 7-8, rewrite 5-6, re-cut below 5. New Agensi skill "First-Frame Hook Gate for Shorts" ($7.99, pending review); Thumbnail 120px gate now live on Agensi at $6.99. Licence-clean, sources credited in sources.md.
 
