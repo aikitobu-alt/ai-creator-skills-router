@@ -16,3 +16,6 @@
     motion, no dead air; score /8, publish only at 7+.
 
 
+
+- **Silent-scroll caption gate (Day 7):** muted, phone size — muted story, safe zone, two-line chunks, one pop word; score /8, publish only at 7+.
+
