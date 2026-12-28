@@ -1,4 +1,8 @@
 # Changelog
+
+## 2026-12-28 — Day 7: the silent-scroll caption gate
+- Caption routing: judge captions muted at phone size — muted story, safe zone, two-line chunks, one pop word. Score each 0-2; publish 7-8, re-caption 5-6, re-cut below 5. New Agensi skill "Silent-Scroll Caption Gate" ($6.49, pending review); Loop-End Gate now live on Agensi at $5.99. Licence-clean, sources credited in sources.md.
+
 ## 2026-12-27 — Day 6: the loop-end gate
 - Ending routing: score the last two seconds — bridge line, visual echo,
   cut on motion, no dead air. Score each 0-2; publish 7-8, rewrite the
