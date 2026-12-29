@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29 — Day 8: the character drift gate
+- Character routing: judge consistency on the final export against one anchor frame — anchor match, identity marks, outfit lock, join frames. Score each 0-2; publish 7-8, fix 5-6, re-generate the failing clip below 5. New Agensi skill "Character Drift Gate for AI Video" ($7.49, pending review); Silent-Scroll Caption Gate now live on Agensi at $6.49. Licence-clean, sources credited in sources.md.
+
 ## 2026-12-28 — Day 7: the silent-scroll caption gate
 - Caption routing: judge captions muted at phone size — muted story, safe zone, two-line chunks, one pop word. Score each 0-2; publish 7-8, re-caption 5-6, re-cut below 5. New Agensi skill "Silent-Scroll Caption Gate" ($6.49, pending review); Loop-End Gate now live on Agensi at $5.99. Licence-clean, sources credited in sources.md.
 
