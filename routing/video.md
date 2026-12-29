@@ -19,3 +19,5 @@
 
 - **Silent-scroll caption gate (Day 7):** muted, phone size — muted story, safe zone, two-line chunks, one pop word; score /8, publish only at 7+.
 
+
+- **Character drift gate (Day 8):** final export vs one anchor frame — anchor match, identity marks, outfit lock, join frames; score /8, publish only at 7+.
