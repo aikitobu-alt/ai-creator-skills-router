@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-30 — Day 9: the voice clarity gate
+- Audio routing: judge narration on a phone speaker at 50% — first-word punch, music ducking, consonant clarity, pacing. Score each 0-2; publish 7-8, fix 5-6, re-record/re-mix below 5. New Agensi skill "Voice Clarity Gate for AI Video" ($6.99, pending review); Character Drift Gate now live on Agensi at $7.49. Licence-clean, sources credited in sources.md.
+
 ## 2026-12-29 — Day 8: the character drift gate
 - Character routing: judge consistency on the final export against one anchor frame — anchor match, identity marks, outfit lock, join frames. Score each 0-2; publish 7-8, fix 5-6, re-generate the failing clip below 5. New Agensi skill "Character Drift Gate for AI Video" ($7.49, pending review); Silent-Scroll Caption Gate now live on Agensi at $6.49. Licence-clean, sources credited in sources.md.
 
