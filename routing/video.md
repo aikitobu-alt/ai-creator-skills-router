@@ -23,3 +23,4 @@
 - **Character drift gate (Day 8):** final export vs one anchor frame — anchor match, identity marks, outfit lock, join frames; score /8, publish only at 7+.
 - **Voice clarity gate (Day 9):** phone speaker, 50% volume — first-word punch, music ducking, consonant clarity, pacing; score /8, publish only at 7+.
 
+- **Payoff timing gate (Day 10):** time promise, first proof, open loop, payoff; proof by 25% of runtime, payoff in final 20%; score /8, publish only at 7+.
