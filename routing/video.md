@@ -24,3 +24,6 @@
 - **Voice clarity gate (Day 9):** phone speaker, 50% volume — first-word punch, music ducking, consonant clarity, pacing; score /8, publish only at 7+.
 
 - **Payoff timing gate (Day 10):** time promise, first proof, open loop, payoff; proof by 25% of runtime, payoff in final 20%; score /8, publish only at 7+.
+
+- **Safe-zone framing gate (Day 11):** map 4 danger bands — subject centre-safe, hook upper-middle, counter/proof never bottom, edge discipline outer 5%; score each 0-2, publish 7-8, reframe 5-6, rebuild below 5.
+
