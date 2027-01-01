@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 — Day 11: the safe-zone framing gate
+- Framing routing: map 4 danger bands before publishing — subject centre-safe, hook upper-middle, counter/proof never bottom, edge discipline outer 5%. Score each 0-2; publish 7-8, reframe 5-6, rebuild below 5. New Agensi skill "Safe-Zone Framing Gate for Shorts" ($6.99, pending review): https://agensi.io/skills/safe-zone-framing-gate-for-shorts
+
 ## 2026-12-31 — Day 10: the payoff timing gate
 - Retention routing: time promise, first proof, open loop and payoff second by second; first proof by 25% of runtime, payoff inside the final 20%, score /8, publish only at 7+. New Agensi skill "Payoff Timing Gate for Shorts" ($8.49, pending review); Voice Clarity Gate now live on Agensi at $6.99. Licence-clean, sources credited in sources.md.
 
